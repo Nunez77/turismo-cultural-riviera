@@ -1,0 +1,16 @@
+# Datos crudos de fuente: NO se redistribuyen (ver DESCARGAR.md)
+*.pdf
+*.xlsx
+*.xls
+*.zip
+raw/
+data/sedetur/
+
+# Borrador del artículo (vive en el sitio, no en el repo de método)
+PULSE_*_prosa_*.md
+
+# Entorno
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
